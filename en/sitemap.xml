@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/verilog-to-gds/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/" />
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/tech/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/tech/" />
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/vector-udp-rsyslog-fanout/</loc>
+    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/wazuh-zitadel-sso/</loc>
+    <lastmod>2026-04-06T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/dumb-vibe-coders/</loc>
+    <lastmod>2026-03-01T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/ccc-vs-gcc/</loc>
+    <lastmod>2026-02-08T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/go-mod-verify/</loc>
+    <lastmod>2023-11-30T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/ansible-redact/</loc>
+    <lastmod>2023-11-17T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/tech/photoprism-hetzner/</loc>
+    <lastmod>2023-08-21T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/tech/photoprism-hetzner/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/tech/photoprism-hetzner/" />
+  </url>
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/</loc>
+    <lastmod>2023-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/" />
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/zugspitze/</loc>
+    <lastmod>2023-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/zugspitze/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/zugspitze/" />
+  </url>
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/rheinfalls/</loc>
+    <lastmod>2022-08-14T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/rheinfalls/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/rheinfalls/" />
+  </url>
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/page/anupama/</loc>
+    <lastmod>2022-08-03T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/page/anupama/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/page/anupama/" />
+  </url>
+  
+  <url>
+    <loc>https://harshanu.space/en/page/about/</loc>
+    <lastmod>2022-08-03T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/page/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/page/about/" />
+  </url>
+  
+  <url>
+    <loc>https://harshanu.space/en/page/harsha/</loc>
+    <lastmod>2022-08-03T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/page/harsha/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/page/harsha/" />
+  </url>
+  
+  <url>
+    <loc>https://harshanu.space/en/page/</loc>
+    <lastmod>2022-08-03T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/page/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/page/" />
+  </url>
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/nice/</loc>
+    <lastmod>2022-04-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/venice/</loc>
+    <lastmod>2022-02-14T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/amsterdam/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/barcelona/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/barcelona/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/barcelona/" />
+  </url>
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/chiemsee/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/colombo/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/como/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/eibsee/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/marriage/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/marriage/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/marriage/" />
+  </url>
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/innsbruck/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/koenigsee/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/norway/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/palma/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/salzburg/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/salzburg/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/salzburg/" />
+  </url>
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/strasbourg/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/strasbourg/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/strasbourg/" />
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/tegernsee/</loc>
+    <lastmod>2021-08-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/achensee/</loc>
+    <lastmod>2021-08-15T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/achensee/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/achensee/" />
+  </url>
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/engaged/</loc>
+    <lastmod>2021-03-14T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/oslo/</loc>
+    <lastmod>2020-07-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/walchensee/</loc>
+    <lastmod>2020-06-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  
+  
+  
+  <url>
+    <loc>https://harshanu.space/en/blog/tromso/</loc>
+    <lastmod>2020-01-18T00:00:00+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harshanu.space/en/blog/tromso/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://harshanu.space/de/blog/tromso/" />
+  </url>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</urlset>

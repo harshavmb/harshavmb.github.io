@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aes on Harshanu</title>
+    <link>https://harshanu.space/en/tags/aes/</link>
+    <description>Recent content in Aes on Harshanu</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://harshanu.space/en/tags/aes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From 334 Lines of Verilog to a Sky130 Chip Layout</title>
+      <link>https://harshanu.space/en/tech/verilog-to-gds/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://harshanu.space/en/tech/verilog-to-gds/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;I trained as an Electronics and Communication engineer, then spent the next thirteen and a half years doing infrastructure and software, and recently got curious about what is actually under all the crypto I use every day. Not the maths — I&amp;rsquo;m fine with the maths — the &lt;em&gt;silicon&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;So I wrote some Verilog: AES-256, SHA-256 and the register-bus glue between them — 334 lines across three files. Then I pushed it through the open-source tool chain until it came out the other end as a &lt;strong&gt;GDS file&lt;/strong&gt;: 169 MB of polygons that describe, down to the nanometre, where every transistor and every wire would sit on a piece of sky130 silicon.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
